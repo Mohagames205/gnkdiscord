@@ -4,6 +4,9 @@
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        document.documentElement.dataset.theme = localStorage.getItem('theme') === 'light' ? 'light' : 'dark';
+    </script>
 
         <!-- SEO Meta Tags -->
     <meta name="description" content="Privacyverklaring Medicus Discord Bot – hoe we je persoonsgegevens verwerken en beschermen.">
@@ -16,12 +19,20 @@
     <meta property="og:type" content="website">
     
     <title>Privacyverklaring Medicus Discord Bot</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="theme.js" defer></script>
 </head>
 
 <body>
-    <div class="priv-container" width=90vw>
+    <div class="site-shell privacy-shell">
+        <header class="site-header privacy-header">
+            <a class="wordmark" href="index.html"><span class="wordmark-gnk">gnk</span>discord</a>
+            <button class="theme-toggle" type="button" role="switch" aria-checked="true" aria-label="Donkere modus">
+                <span class="theme-track" aria-hidden="true"><span class="theme-thumb"></span></span>
+                <span class="theme-label">Donker</span>
+            </button>
+        </header>
+        <main class="priv-container">
 
         <h1>Privacyverklaring Medicus Discord Bot</h1>
 
@@ -119,6 +130,7 @@
             <a href="index.html" class="button" >Terug naar startpagina</a>
         </div> 
         
+        </main>
     </div>
 </body>
 </html>
