@@ -8,7 +8,7 @@
     --accent: #6eaef2;
     --accent-hover: #89c0ff;
     --line: rgba(157, 189, 226, 0.2);
-    --surface: rgba(24, 43, 71, 0.82);
+    --surface: rgba(27, 49, 80, 0.84);
     --row: rgba(121, 169, 222, 0.055);
 }
 
@@ -22,7 +22,7 @@
     --accent: #286da9;
     --accent-hover: #1e5d96;
     --line: rgba(33, 79, 125, 0.2);
-    --surface: rgba(194, 215, 236, 0.52);
+    --surface: rgba(198, 218, 237, 0.76);
     --row: rgba(46, 99, 153, 0.055);
 }
 
@@ -74,8 +74,12 @@ button:focus-visible {
 }
 
 .wordmark span {
-    color: var(--muted);
-    font-weight: 400;
+    color: var(--accent);
+    font-weight: 750;
+}
+
+.wordmark .wordmark-gnk {
+    color: var(--accent);
 }
 
 .theme-toggle {
@@ -133,12 +137,18 @@ button:focus-visible {
     flex: 1;
     display: grid;
     place-items: center;
-    padding: 5rem 0;
+    padding: 4rem 0;
     text-align: center;
 }
 
 .hero-copy {
-    width: min(780px, 100%);
+    width: min(920px, 100%);
+    padding: clamp(2.5rem, 7vw, 5.25rem);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: var(--surface);
+    box-shadow: 0 24px 56px rgba(4, 17, 34, 0.18);
+    backdrop-filter: blur(12px);
 }
 
 h1 {
@@ -363,6 +373,11 @@ tbody tr:nth-child(even) {
 
     .hero {
         padding: 4rem 0;
+    }
+
+    .hero-copy {
+        padding: 2.4rem 1.4rem;
+        border-radius: 16px;
     }
 
     h1 {
